@@ -1,5 +1,7 @@
 # Reselling tracker spreadsheet for Google Sheets and Excel
 
+[Español](README.es.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md)
+
 A free inventory and profit spreadsheet for sneaker and streetwear resellers. You type the purchase and the sale of each pair. The formulas calculate payout, profit, ROI and days to sell, and add up your sales per marketplace and per month.
 
 **[Copy the template to your Google Drive](https://docs.google.com/spreadsheets/d/11fU_LcEjuqec4aoZA--Q4jZcHK5c0q6f7_Lgd8hYI5I/copy)** (Google Sheets, one click)
@@ -15,6 +17,7 @@ A free inventory and profit spreadsheet for sneaker and streetwear resellers. Yo
 - **Google Sheets:** [make a copy](https://docs.google.com/spreadsheets/d/11fU_LcEjuqec4aoZA--Q4jZcHK5c0q6f7_Lgd8hYI5I/copy) of the template, or [look at it](https://docs.google.com/spreadsheets/d/11fU_LcEjuqec4aoZA--Q4jZcHK5c0q6f7_Lgd8hYI5I/edit) first.
 - **Excel:** open the file and click Enable Editing.
 - **LibreOffice Calc and Apple Numbers** open it too.
+- **Other languages:** the folder [translations](translations) holds the same file in Spanish, Polish, German, French and Italian.
 
 Delete the two example rows before you start. The file has 1,000 prepared rows. After row 1,000, copy the formulas of the last row down.
 

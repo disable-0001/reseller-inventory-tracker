@@ -12,6 +12,11 @@ from collections import defaultdict
 from datetime import date, datetime
 
 OLD_STOCK_DAYS = 60
+# The translated trackers have the same columns in the same order. Only the words differ.
+COLUMNS = ["SKU / style code", "Product", "Size", "Purchase date", "Purchase price", "Marketplace", "Listed price", "Sale date",
+           "Sale price", "Fees", "Payout", "Profit", "ROI", "Days to sell", "Status", "Notes"]
+SOLD = {"Sold", "Vendido", "Sprzedane", "Verkauft", "Vendu", "Venduto"}
+RETURNED = {"Returned", "Devuelto", "Zwrócone", "Retourniert", "Retourné", "Reso"}
 
 
 def load(path):
@@ -20,8 +25,11 @@ def load(path):
             rows = list(csv.reader(f))
     else:
         import openpyxl
-        rows = [list(r) for r in openpyxl.load_workbook(path)["Inventory"].iter_rows(values_only=True)]
+        sheet = next(ws for ws in openpyxl.load_workbook(path) if str(ws["A1"].value).startswith("SKU"))
+        rows = [list(r) for r in sheet.iter_rows(values_only=True)]
     head = [str(h or "").strip() for h in rows[0]]
+    if len(head) >= len(COLUMNS) and head[0].startswith("SKU"):
+        head[:len(COLUMNS)] = COLUMNS
     return [(n, dict(zip(head, r))) for n, r in enumerate(rows[1:], 2) if r and str(r[0] or "").strip()]
 
 
@@ -52,10 +60,10 @@ def check(rows, today):
             problems.append(f"{name}: sale date and sale price must both be filled or both be empty")
         if sale and fees is None:
             problems.append(f"{name}: sold without fees, so the profit is too high")
-        if sale and r["Status"] not in ("Sold", "Returned"):
+        if sale and r["Status"] not in SOLD | RETURNED:
             problems.append(f"{name}: has a sale date, but the status is {r['Status'] or 'empty'}")
-        if not sale and r["Status"] == "Sold":
-            problems.append(f"{name}: status is Sold, but the sale date is empty")
+        if not sale and r["Status"] in SOLD:
+            problems.append(f"{name}: status is {r['Status']}, but the sale date is empty")
         if sale and bought and sale < bought:
             problems.append(f"{name}: the sale date is before the purchase date")
         if sale and price is not None:
