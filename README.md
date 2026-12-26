@@ -49,6 +49,8 @@ The tab needs one input: the year of the monthly table (cell B37). It shows the 
 2. **A second listing is not a second row.** A pair that is live on three marketplaces is one row. Write the other sites in Notes.
 3. **Copy the fees from the payout of the order.** Do not use a fixed percentage. The fee depends on the marketplace, your seller level, your country and the shipping method. The table [sneaker-marketplace-fees](https://github.com/disable-0001/sneaker-marketplace-fees) shows the published fees of the large marketplaces.
 
+A business in the EU that buys from private sellers can often pay VAT on the margin only. [vat-margin-scheme-calculator](https://github.com/disable-0001/vat-margin-scheme-calculator) calculates that VAT for one pair or for a CSV list.
+
 ## Weekly check with Python (optional)
 
 `check.py` reads the file and lists the rows that make the totals wrong: a sale without fees, a sale date without a price, a status that does not match, the same pair typed twice. It also shows the unsold pairs that are 60 days or more in stock. It changes nothing in the file.
