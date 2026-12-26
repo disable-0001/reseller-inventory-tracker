@@ -2,6 +2,8 @@
 
 A free inventory and profit spreadsheet for sneaker and streetwear resellers. You type the purchase and the sale of each pair. The formulas calculate payout, profit, ROI and days to sell, and add up your sales per marketplace and per month.
 
+**[Copy the template to your Google Drive](https://docs.google.com/spreadsheets/d/11fU_LcEjuqec4aoZA--Q4jZcHK5c0q6f7_Lgd8hYI5I/copy)** (Google Sheets, one click)
+
 **[Download reseller-inventory-tracker.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/reseller-inventory-tracker.xlsx)** (82 KB, no macros, no scripts, no sign-up)
 
 ![Inventory tab: six example pairs with purchase price, marketplace, sale price, fees and the calculated payout, profit, ROI and days to sell](images/inventory-tab.png)
@@ -10,7 +12,7 @@ A free inventory and profit spreadsheet for sneaker and streetwear resellers. Yo
 
 ## Open it
 
-- **Google Sheets:** in Google Drive choose New → File upload, open the file, then File → Save as Google Sheets. In a blank sheet you can also use File → Import → Upload → Replace spreadsheet.
+- **Google Sheets:** [make a copy](https://docs.google.com/spreadsheets/d/11fU_LcEjuqec4aoZA--Q4jZcHK5c0q6f7_Lgd8hYI5I/copy) of the template, or [look at it](https://docs.google.com/spreadsheets/d/11fU_LcEjuqec4aoZA--Q4jZcHK5c0q6f7_Lgd8hYI5I/edit) first.
 - **Excel:** open the file and click Enable Editing.
 - **LibreOffice Calc and Apple Numbers** open it too.
 
