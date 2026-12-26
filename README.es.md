@@ -4,7 +4,9 @@
 
 Para saber cuánto ganas con cada artículo: **beneficio = precio de venta − todas las comisiones − precio de compra**. Esta plantilla gratis lo calcula por ti. Escribes la compra y la venta de cada par; las fórmulas calculan el cobro, el beneficio, el ROI y los días hasta la venta, y suman las ventas por marketplace y por mes.
 
-**[Descargar plantilla-reventa.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/plantilla-reventa.xlsx)** (sin macros, sin registro). Para Google Sheets: Archivo → Importar → Subir.
+**[Copiar la plantilla en tu Google Drive](https://docs.google.com/spreadsheets/d/1Y0JTXXhaXAMS95j1pfkARFgnjpfo8fhMHv0Fhu93-yA/copy)**
+
+**[Descargar plantilla-reventa.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/plantilla-reventa.xlsx)** (sin macros, sin registro).
 
 ![Hoja de inventario con seis pares de ejemplo: compra, marketplace, venta, comisiones, cobro, beneficio y ROI](images/es.png)
 

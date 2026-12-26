@@ -4,7 +4,9 @@
 
 Il profitto di un articolo è: **prezzo di vendita − tutte le commissioni − prezzo di acquisto**. Questo foglio gratuito fa il calcolo. Scrivi l'acquisto e la vendita di ogni paio; le formule calcolano incasso, profitto, ROI e giorni alla vendita e sommano le vendite per marketplace e per mese.
 
-**[Scarica foglio-reselling.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/foglio-reselling.xlsx)** (senza macro, senza registrazione). In Fogli Google: File → Importa → Carica.
+**[Copia il foglio nel tuo Google Drive](https://docs.google.com/spreadsheets/d/1RHpDC5hspmNIXk0ETbNvOMZobI12mU__0dZndjuAcgA/copy)**
+
+**[Scarica foglio-reselling.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/foglio-reselling.xlsx)** (senza macro, senza registrazione).
 
 ![Foglio inventario con sei paia di esempio: acquisto, marketplace, vendita, commissioni, incasso, profitto e ROI](images/it.png)
 

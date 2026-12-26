@@ -4,7 +4,9 @@
 
 Der Gewinn eines Artikels ist: **Verkaufspreis − alle Gebühren − Einkaufspreis**. Diese kostenlose Tabelle rechnet das für dich. Du trägst Einkauf und Verkauf jedes Paares ein; die Formeln berechnen Auszahlung, Gewinn, ROI und Tage bis zum Verkauf und summieren die Verkäufe nach Marktplatz und Monat.
 
-**[Herunterladen: reselling-tabelle.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/reselling-tabelle.xlsx)** (keine Makros, keine Anmeldung). In Google Tabellen: Datei → Importieren → Hochladen.
+**[Tabelle in dein Google Drive kopieren](https://docs.google.com/spreadsheets/d/1higEjiefmRduAvcYQpxyWRs4DKBJmGdTjlqA85dJ7Mg/copy)**
+
+**[Herunterladen: reselling-tabelle.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/reselling-tabelle.xlsx)** (keine Makros, keine Anmeldung).
 
 ![Bestandsblatt mit sechs Beispielpaaren: Einkauf, Marktplatz, Verkauf, Gebühren, Auszahlung, Gewinn und ROI](images/de.png)
 

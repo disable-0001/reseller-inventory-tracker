@@ -4,7 +4,9 @@
 
 Le bénéfice d'un article est : **prix de vente − tous les frais − prix d'achat**. Ce tableau gratuit fait le calcul. Vous écrivez l'achat et la vente de chaque paire ; les formules calculent le versement, le bénéfice, le ROI et les jours avant vente, puis additionnent les ventes par plateforme et par mois.
 
-**[Télécharger tableau-achat-revente.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/tableau-achat-revente.xlsx)** (sans macro, sans inscription). Dans Google Sheets : Fichier → Importer → Importer un fichier.
+**[Copier le tableau dans votre Google Drive](https://docs.google.com/spreadsheets/d/1r5N7CWlBSTffqxzKSOdhDtGJbup9jI96LgzpQRg0So4/copy)**
+
+**[Télécharger tableau-achat-revente.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/tableau-achat-revente.xlsx)** (sans macro, sans inscription).
 
 ![Onglet d'inventaire avec six paires d'exemple : achat, plateforme, vente, frais, versement, bénéfice et ROI](images/fr.png)
 

@@ -4,7 +4,9 @@
 
 Zysk z jednej rzeczy to: **cena sprzedaży − wszystkie prowizje i opłaty − cena zakupu**. Ten darmowy arkusz liczy to za Ciebie. Wpisujesz zakup i sprzedaż każdej pary, a formuły liczą wypłatę, zysk, ROI i dni do sprzedaży oraz sumują sprzedaż według platformy i miesiąca.
 
-**[Pobierz arkusz-resellera.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/arkusz-resellera.xlsx)** (bez makr, bez rejestracji). W Arkuszach Google: Plik → Importuj → Prześlij.
+**[Skopiuj arkusz na swój Dysk Google](https://docs.google.com/spreadsheets/d/1FFRieBB9dlnS0Fi0oW7mkDVeq3yFnfznEHanojToC8c/copy)**
+
+**[Pobierz arkusz-resellera.xlsx](https://github.com/disable-0001/reseller-inventory-tracker/raw/main/translations/arkusz-resellera.xlsx)** (bez makr, bez rejestracji).
 
 ![Arkusz magazynu z sześcioma przykładowymi parami: zakup, platforma, sprzedaż, prowizje, wypłata, zysk i ROI](images/pl.png)
 
